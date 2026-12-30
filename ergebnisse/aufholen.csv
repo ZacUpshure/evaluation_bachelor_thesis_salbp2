@@ -1,0 +1,7 @@
+kennzahl,wert
+Instanzen,525
+Schritte pro SA-Lauf mit RPW-Start,22500
+Schritte pro SA-Lauf mit Zufallsstart,22500
+Zufallsstart: Schritte bis höchstens 5 % über RPW-Start (Median),1491
+"Zufallsstart: Instanzen, die den Wert des RPW-Starts erreichen",294
+Zufallsstart: Schritte bis zum Wert des RPW-Starts (Median dieser Instanzen),4186
